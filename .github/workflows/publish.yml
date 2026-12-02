@@ -55,6 +55,9 @@ jobs:
       #         mdbook build -d book/$po_lang
       #         echo "::endgroup::"
       #     done
+      - name: Build Russian translation
+        working-directory: ru
+        run: mdbook build -d ../book/ru
 
       - name: Setup Pages
         id: pages
