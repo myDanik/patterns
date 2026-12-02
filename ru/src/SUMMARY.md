@@ -1,0 +1,61 @@
+# Содержание
+
+- [Введение](./intro.md)
+  - [Переводы](./translations.md)
+- [Идиомы](./idioms/index.md)
+  - [Используйте заимствованные типы для
+    аргументов](./idioms/coercion-arguments.md)
+  - [Конкатенация строк с помощью format!](./idioms/concat-format.md)
+  - [Конструктор](./idioms/ctor.md)
+  - [Типаж Default](./idioms/default.md)
+  - [Коллекции — это умные указатели](./idioms/deref.md)
+  - [Финализация в деструкторах](./idioms/dtor-finally.md)
+  - [`mem::{take(_), replace(_)}`](./idioms/mem-replace.md)
+  - [Динамическая диспетчеризация на стеке](./idioms/on-stack-dyn-dispatch.md)
+  - [Интерфейс внешних функций (FFI)](./idioms/ffi/intro.md)
+    - [Идиоматическая обработка ошибок](./idioms/ffi/errors.md)
+    - [Приём строк](./idioms/ffi/accepting-strings.md)
+    - [Передача строк](./idioms/ffi/passing-strings.md)
+  - [Итерация по `Option`](./idioms/option-iter.md)
+  - [Передача переменных в замыкание](./idioms/pass-var-to-closure.md)
+  - [Приватность для расширяемости](./idioms/priv-extend.md)
+  - [Простая инициализация документации](./idioms/rustdoc-init.md)
+  - [Временная изменяемость](./idioms/temporary-mutability.md)
+  - [Возврат потреблённого аргумента при
+    ошибке](./idioms/return-consumed-arg-on-error.md)
+
+- [Паттерны проектирования](./patterns/index.md)
+  - [Поведенческие](./patterns/behavioural/intro.md)
+    - [Команда](./patterns/behavioural/command.md)
+    - [Интерпретатор](./patterns/behavioural/interpreter.md)
+    - [Newtype](./patterns/behavioural/newtype.md)
+    - [RAII-обёртки](./patterns/behavioural/RAII.md)
+    - [Стратегия](./patterns/behavioural/strategy.md)
+    - [Посетитель](./patterns/behavioural/visitor.md)
+  - [Порождающие](./patterns/creational/intro.md)
+    - [Строитель](./patterns/creational/builder.md)
+    - [Свёртка](./patterns/creational/fold.md)
+  - [Структурные](./patterns/structural/intro.md)
+    - [Композиция структур](./patterns/structural/compose-structs.md)
+    - [Предпочитайте небольшие крейты](./patterns/structural/small-crates.md)
+    - [Ограничивайте небезопасность небольшими
+      модулями](./patterns/structural/unsafe-mods.md)
+    - [Избегайте сложных ограничений типов с помощью собственных
+      типажей](./patterns/structural/trait-for-bounds.md)
+  - [Интерфейс внешних функций (FFI)](./patterns/ffi/intro.md)
+    - [API на основе объектов](./patterns/ffi/export.md)
+    - [Консолидация типов в обёртки](./patterns/ffi/wrappers.md)
+
+- [Антипаттерны](./anti_patterns/index.md)
+  - [Клонирование, чтобы удовлетворить проверку
+    заимствований](./anti_patterns/borrow_clone.md)
+  - [`#[deny(warnings)]`](./anti_patterns/deny-warnings.md)
+  - [Полиморфизм через Deref](./anti_patterns/deref.md)
+
+- [Функциональное программирование](./functional/index.md)
+  - [Парадигмы программирования](./functional/paradigms.md)
+  - [Обобщения как классы типов](./functional/generics-type-classes.md)
+  - [Функциональная оптика](./functional/optics.md)
+
+- [Дополнительные материалы](./additional_resources/index.md)
+  - [Принципы проектирования](./additional_resources/design-principles.md)

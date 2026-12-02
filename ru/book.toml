@@ -1,0 +1,26 @@
+[book]
+title = "Паттерны проектирования Rust"
+authors = ["the rust-unofficial authors"]
+description = "Каталог паттернов проектирования, антипаттернов и идиом Rust"
+language = "ru"
+src = "src"
+
+[build]
+create-missing = false
+
+[rust]
+edition = "2024"
+
+[output.html]
+smart-punctuation = true
+default-theme = "rust"
+site-url = "/patterns/ru/"
+git-repository-url = "https://github.com/rust-unofficial/patterns"
+edit-url-template = "https://github.com/rust-unofficial/patterns/edit/main/{path}"
+
+[output.html.fold]
+enable = true
+level = 1
+
+[output.html.playground]
+editable = false
